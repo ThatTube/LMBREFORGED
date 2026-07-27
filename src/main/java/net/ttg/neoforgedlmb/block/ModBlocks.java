@@ -36,6 +36,87 @@ public class ModBlocks {
                     new Block(BlockBehaviour.Properties.of().strength(1.5f, 6f)
                             .sound(SoundType.STONE).requiresCorrectToolForDrops()));
 
+    public static final DeferredBlock<Block> WITHERED_BONE_BLOCK = registerBlock("withered_bone_block",
+            () ->
+                    new Block(BlockBehaviour.Properties.of().strength(1.5f, 6f)
+                            .sound(SoundType.BONE_BLOCK).requiresCorrectToolForDrops()));
+
+    public static final DeferredBlock<Block> CARVED_BONE_BLOCK = registerBlock("carved_bone_block",
+            () ->
+                    new Block(BlockBehaviour.Properties.of().strength(1.5f, 6f)
+                            .sound(SoundType.BONE_BLOCK).requiresCorrectToolForDrops()));
+
+    public static final DeferredBlock<Block> RAW_MAGMA_BLOCK = registerBlock("raw_magma_block",
+            () ->
+                    new Block(BlockBehaviour.Properties.of().strength(1.5f, 6f)
+                            .sound(SoundType.SHROOMLIGHT).requiresCorrectToolForDrops()));
+
+    public static final DeferredBlock<Block> SOUL_LIGHT = registerBlock("soul_light",
+            () ->
+                    new Block(BlockBehaviour.Properties.of().strength(1.5f, 6f)
+                            .sound(SoundType.FROGLIGHT).requiresCorrectToolForDrops()));
+
+    public static final DeferredBlock<Block> BLUE_SOUL_LIGHT = registerBlock("blue_soul_light",
+            () ->
+                    new Block(BlockBehaviour.Properties.of().strength(1.5f, 6f)
+                            .sound(SoundType.FROGLIGHT).requiresCorrectToolForDrops()));
+
+    public static final DeferredBlock<Block> COPPER_FALL = registerBlock("copper_fall",
+            () ->
+                    new Block(BlockBehaviour.Properties.of().strength(1.5f, 6f)
+                            .sound(SoundType.COPPER).requiresCorrectToolForDrops()));
+
+    public static final DeferredBlock<Block> COPPER_LAVA = registerBlock("copper_lava",
+            () ->
+                    new Block(BlockBehaviour.Properties.of().strength(1.5f, 6f)
+                            .sound(SoundType.COPPER).requiresCorrectToolForDrops()));
+
+    public static final DeferredBlock<Block> COPPER_BOOOM = registerBlock("copper_booom",
+            () ->
+                    new Block(BlockBehaviour.Properties.of().strength(1.5f, 6f)
+                            .sound(SoundType.COPPER).requiresCorrectToolForDrops()));
+
+    public static final DeferredBlock<Block> INDESTRUCTIBLE_BLOCK = registerBlock("indestructible_block",
+            () ->
+                    new Block(BlockBehaviour.Properties.of().strength(-1f, 3600000f)
+                            .sound(SoundType.STONE).requiresCorrectToolForDrops().strength(-1f)));
+
+    public static final DeferredBlock<Block> CORIUM = registerBlock("corium",
+            () ->
+                    new Block(BlockBehaviour.Properties.of().strength(1f, 22f)
+                            .sound(SoundType.ROOTED_DIRT).requiresCorrectToolForDrops()));
+
+    public static final DeferredBlock<Block> BLORIUM = registerBlock("blorium",
+            () ->
+                    new Block(BlockBehaviour.Properties.of().strength(1f, 22f)
+                            .sound(SoundType.WET_GRASS).requiresCorrectToolForDrops()));
+
+    public static final DeferredBlock<Block> OPAL_ORE_IN_DOOM_ROCK = registerBlock("opal_ore_in_doom_rock.json",
+            () ->
+                    new Block(BlockBehaviour.Properties.of().strength(2f, 22f)
+                            .sound(SoundType.BASALT).requiresCorrectToolForDrops()));
+
+    public static final DeferredBlock<Block> DOOM_ROCK = registerBlock("doom_rock",
+            () ->
+                    new Block(BlockBehaviour.Properties.of().strength(2f, 22f)
+                            .sound(SoundType.BASALT).requiresCorrectToolForDrops()));
+
+    public static final DeferredBlock<Block> OPAL_ORE_IN_CORIUM = registerBlock("opal_ore_in_corium",
+            () ->
+                    new Block(BlockBehaviour.Properties.of().strength(2f, 22f)
+                            .sound(SoundType.ROOTED_DIRT).requiresCorrectToolForDrops()));
+
+    public static final DeferredBlock<Block> COBBLED_DOOM_ROCK = registerBlock("cobbled_doom_rock",
+            () ->
+                    new Block(BlockBehaviour.Properties.of().strength(2f, 22f)
+                            .sound(SoundType.BASALT).requiresCorrectToolForDrops()));
+
+
+    public static final DeferredBlock<Block> CARVED_WITHERED_BONE_BLOCK = registerBlock("carved_withered_bone_block.json.json",
+            () ->
+                    new Block(BlockBehaviour.Properties.of().strength(1.5f, 6f)
+                            .sound(SoundType.BONE_BLOCK).requiresCorrectToolForDrops()));
+
 
     private static <T extends Block> DeferredBlock<T> registerBlock(String name, Supplier<T> block) {
         DeferredBlock<T> toReturn = BLOCKS.register(name, block);

@@ -27,6 +27,15 @@ sourceSets.main.resources {
 }
 
 repositories {
+    maven {
+        name = 'GeckoLib'
+        url 'https://dl.cloudsmith.io/public/geckolib3/geckolib/maven/'
+        content {
+            includeGroup("software.bernie.geckolib")
+        }
+    }
+
+    maven { url 'https://api.modrinth.com/maven' } // ou o maven oficial do KosmX
     // Add here additional repositories if required by some of the dependencies below.
 }
 
@@ -118,7 +127,12 @@ configurations {
 }
 
 dependencies {
+
+    implementation "software.bernie.geckolib:geckolib-neoforge-1.21.1:4.9.2"
     // Example optional mod dependency with JEI
+
+    implementation "maven.modrinth:playeranimator:2.0.1+1.21.1-forge"
+    // se usar bendy-lib para animações mais avançadas (ex: bones que dobram), adicione também
     // The JEI API is declared for compile time use, while the full JEI artifact is used at runtime
     // compileOnly "mezz.jei:jei-${mc_version}-common-api:${jei_version}"
     // compileOnly "mezz.jei:jei-${mc_version}-neoforge-api:${jei_version}"

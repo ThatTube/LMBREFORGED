@@ -1,7 +1,34 @@
 package net.ttg.neoforgedlmb;
+// You were expecting a line of code. But it was me, DIO!!
+/*
+⣿⣿⣿⣿⣿⣿⣿⣿⣿⡆⢿⣿⣿⣿⣿⣿⣧⣿⠈⣴⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡟⢿⣿⣿⣿⣦⡙⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿
+⣿⣿⣿⣿⣿⣿⣿⣿⣿⢃⣼⣿⣿⣿⣿⣿⠛⣿⡰⣿⣿⣿⣿⡟⠟⢹⣿⣿⠙⢿⣿⣌⢿⣿⣿⣿⣿⣮⡻⢿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣷
+⣿⣿⣿⣿⣿⣿⣿⣿⣯⠸⢿⣿⣿⣿⣿⣿⣧⣽⡷⠙⣿⠿⢿⣷⠠⡈⠻⣿⣧⠈⠻⣿⣆⠹⣿⣿⣿⣿⣿⣦⡙⠿⣿⣿⣿⣿⣿⣿⣿⡛
+⣿⣿⣿⣿⣯⠉⣙⣛⣋⣴⣾⣿⣿⣿⣿⢣⡈⠘⠇⠀⢿⢠⣆⢻⡆⣿⠆⠈⠛⢧⠻⣦⣍⡓⠀⠶⢶⣶⣶⣶⣶⡶⠚⠿⣿⣿⣿⣿⣿⣿
+⣿⣿⣿⣿⣿⣷⣌⣛⡛⢿⣿⣿⣿⣿⣿⡆⢁⠀⣤⣶⠘⢸⣿⡎⠇⢫⡞⣰⣿⣶⡄⠙⠛⣿⣷⣆⠀⠽⢿⠟⣫⡶⢛⣁⢹⣿⣿⣿⣿⣿
+⣿⣿⣿⣿⣿⣿⣿⡿⢡⠘⣿⣿⡟⣷⠸⡿⠀⣼⣿⣿⣇⠀⠟⠃⠠⠟⠐⠋⢀⣈⠀⣠⣾⣿⣿⣿⣿⣿⠸⢸⣿⢀⣙⢿⠸⣿⣿⣿⣿⣿
+⣿⣿⣿⣿⣿⣿⣿⠁⢃⢸⣿⣿⣧⢸⠀⠀⠀⡙⠻⠘⣿⠐⠀⠃⠀⠀⣴⡀⠂⠉⢰⣿⣿⣿⣿⣿⣿⣿⡄⣸⡿⢸⠟⣸⡇⢻⣿⣿⣿⠟
+⣿⣿⣿⣿⣿⣿⣿⣦⣬⣌⠛⠉⣿⠀⣤⠀⡄⠈⠑⠂⢹⣷⣀⣠⣄⣤⣶⣶⣴⣶⣿⣿⣿⣿⣿⣿⣿⣿⣦⣿⣧⡀⣼⣿⠃⣾⣿⣿⣿⢎
+⣿⣿⣿⣿⣿⣿⣿⡿⠟⢋⠅⠀⡟⠲⢿⣧⢀⡀⢀⣀⠈⢻⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠿⢷⡿⢁⣼⣿⣿⣿⣧⡻
+⣿⣿⣿⣿⣿⣿⣿⣿⣶⣶⣾⡇⢠⠁⢈⠻⡆⣿⣿⣿⠀⣾⠿⢿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⢰⢰⣶⣿⣿⣿⣿⣿⢯⣕
+⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣷⣼⣷⣼⣿⣦⠸⣿⣿⣦⣙⣶⣶⣾⣿⣿⣿⣿⣿⡟⢹⣿⣿⣿⣿⣿⣿⣿⡇⣼⣆⢻⣿⣿⣿⣿⣿⣟⢿
+⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣦⠹⣿⣿⡟⠛⠛⢛⡭⠵⠖⠂⠀⠀⣿⣿⣿⣿⣿⣿⣿⣿⡇⢻⣿⣦⠀⣿⢻⣿⣿⣿⣦
+⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣧⡙⣿⣷⣆⠉⣤⠖⣫⣴⣶⣾⠇⣿⣿⣿⣿⣿⣿⣿⠟⡡⢾⣿⣿⢡⠇⣼⣿⣿⣿⣿
+⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣌⠻⣿⣷⠀⠸⠿⠿⠿⡋⢀⣿⣿⣿⣿⣿⠟⣡⣾⠇⣿⡿⢃⣠⣆⢿⣿⣿⣿⣿
+⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣷⣌⢻⣦⣍⣛⣚⡩⢴⣿⣿⣿⣿⢟⣵⣾⣿⡟⣸⣿⣿⣿⣿⣿⡆⠶⢶⡏⢱
+⣿⠿⠛⣩⣭⡍⢿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣦⠹⣿⣤⣴⣶⣿⣿⡿⢛⣵⣿⣿⣿⣿⣡⣿⣿⣿⣿⣿⣿⣿⡌⢃⣴⣿
+⣴⢢⣾⣿⣿⣿⡎⢿⡿⢋⣵⣶⣶⣦⠸⣿⣿⣿⣿⣿⣿⣿⣿⣿⡧⠻⠿⠿⠿⢛⣩⣴⣿⣿⣿⣿⣿⣿⣿⣿⠿⠿⣛⣛⣩⣵⡾⢟⣩⣴
+⣶⣶⣶⣶⣦⢹⣿⡈⣴⣿⣿⡿⢋⣥⣾⣿⣿⣿⣿⣿⣿⠟⣋⠥⣒⣣⣤⡐⣿⢸⣿⣿⠿⠿⣛⣻⣭⣭⣶⣶⣿⠿⠿⣛⣫⣵⣾⣿⣿⣿
+⣌⣻⣿⣿⣿⢸⡿⢃⡙⢿⠏⣴⣿⣿⣿⣿⣿⣿⣿⣿⡇⠰⠤⣬⣛⣛⢿⣧⢹⡸⠟⣡⡾⠟⣛⣛⣩⣭⣭⣶⣶⣿⣿⣿⣿⣿⣿⣿⣿⣿
+⣿⣷⣿⣿⣿⢠⣴⣿⣿⠆⣸⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣆⢷⣶⣦⣝⢢⢻⣌⢃⣼⢋⣴⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿
+⣿⡿⣿⡿⢋⣼⣿⣿⢇⣾⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡿⣸⣿⣿⣿⣦⡇⢡⡟⣡⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿
+⣿⠄⣭⣴⣿⣿⣿⢏⣼⣿⣿⣿⣿⣿⣿⣿⠿⠿⣟⣛⣛⣃⢿⣿⣿⣿⣿⢡⡟⣰⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿
+⣧⣾⣿⣿⣿⣿⢏⣾⣿⣿⡿⠟⣻⣭⣵⣶⣿⣿⣿⣿⣿⣿⣷⡝⢿⣿⡏⡞⣸⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿
+⣿⣿⣿⣿⡿⠃⠾⣛⣩⣵⣾⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠿⠂⠋⢁⣠⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿
+⣿⣿⡿⠟⣡⣶⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡟⠃⢠⣴⣾⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿
+ */
 
 import com.mojang.logging.LogUtils;
-import net.minecraft.world.item.CreativeModeTabs;
 import net.neoforged.api.distmarker.Dist;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.bus.api.SubscribeEvent;
@@ -12,11 +39,18 @@ import net.neoforged.fml.config.ModConfig;
 import net.neoforged.fml.event.lifecycle.FMLClientSetupEvent;
 import net.neoforged.fml.event.lifecycle.FMLCommonSetupEvent;
 import net.neoforged.neoforge.common.NeoForge;
-import net.neoforged.neoforge.event.BuildCreativeModeTabContentsEvent;
 import net.neoforged.neoforge.event.server.ServerStartingEvent;
+import net.neoforged.neoforge.network.event.RegisterPayloadHandlersEvent;
+import net.neoforged.neoforge.network.registration.PayloadRegistrar;
+import net.ttg.neoforgedlmb.actions.BootsHabilityMessage;
+import net.ttg.neoforgedlmb.actions.SetupAnimations;
 import net.ttg.neoforgedlmb.block.ModBlocks;
+import net.ttg.neoforgedlmb.entity.ModEntities;
+import net.ttg.neoforgedlmb.entity.ModMobEffects;
+import net.ttg.neoforgedlmb.item.ModArmorMaterials;
 import net.ttg.neoforgedlmb.item.ModCreativeModeTabs;
 import net.ttg.neoforgedlmb.item.ModItems;
+import net.ttg.neoforgedlmb.potion.ModPotions;
 import org.slf4j.Logger;
 
 // The value here should match an entry in the META-INF/neoforge.mods.toml file
@@ -31,20 +65,31 @@ public class ReforgedLMod {
     public ReforgedLMod(IEventBus modEventBus, ModContainer modContainer) {
         // Register the commonSetup method for modloading
         modEventBus.addListener(this::commonSetup);
-
+        modEventBus.addListener(this::registerPayloads);
         // Register ourselves for server and other game events we are interested in.
         // Note that this is necessary if and only if we want *this* class (ExampleMod) to respond directly to events.
         // Do not add this line if there are no @SubscribeEvent-annotated functions in this class, like onServerStarting() below.
         NeoForge.EVENT_BUS.register(this);
 
+
         ModCreativeModeTabs.register(modEventBus);
 
         ModItems.register(modEventBus);
 
+        ModArmorMaterials.register(modEventBus);
+
         ModBlocks.register(modEventBus);
 
+        ModEntities.register(modEventBus);
+
+        ModAttributes.REGISTRY.register(modEventBus);
+
+        ModMobEffects.REGISTRY.register(modEventBus);
+
+        ModPotions.REGISTRY.register(modEventBus);
+
         // Register the item to a creative tab
-        modEventBus.addListener(this::addCreative);
+
 
         // Register our mod's ModConfigSpec so that FML can create and load the config file for us
         modContainer.registerConfig(ModConfig.Type.COMMON, Config.SPEC);
@@ -55,24 +100,19 @@ public class ReforgedLMod {
     }
 
     // Add the example block item to the building blocks tab
-    private void addCreative(BuildCreativeModeTabContentsEvent event) {
-        if (event.getTabKey() == ModCreativeModeTabs.LMB_ITEMS_TAB) {
-            event.accept(ModItems.GREEN_MAGMA_CREAM);
-            event.accept(ModItems.GREEN_MAGMA_BUCKET);
-            event.accept(ModItems.RAW_MAGMA_BUCKET);
-            event.accept(ModItems.GERADOR_DE_WAVES);
-            event.accept(ModItems.STONE_CUIRLASS);
-        }
-        if (event.getTabKey() == ModCreativeModeTabs.LMB_BLOCKS_TAB) {
-            event.accept(ModBlocks.GREEN_MAGMA_BLOCK);
-            event.accept(ModBlocks.POLISHED_CRACKED_BLACKSTONE_BLOCK);
-        }
-    }
 
     // You can use SubscribeEvent and let the Event Bus discover methods to call
     @SubscribeEvent
     public void onServerStarting(ServerStartingEvent event) {
 
+    }
+
+    private void registerPayloads(RegisterPayloadHandlersEvent event) {
+        final PayloadRegistrar registrar = event.registrar("1");
+        BootsHabilityMessage.registerMessage(registrar);
+        SetupAnimations.NeoforgedlmbModAnimationMessage.registerMessage(registrar);
+        // TauntMessage.registerMessage(registrar);
+        // CMessage.registerMessage(registrar);
     }
 
     @EventBusSubscriber(modid = MOD_ID, bus = EventBusSubscriber.Bus.MOD, value = Dist.CLIENT)

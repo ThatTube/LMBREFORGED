@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "neoforgedlmb:block/corium",
+    "up": "neoforgedlmb:block/blorium_top",
+    "north": "neoforgedlmb:block/blorium",
+    "east": "neoforgedlmb:block/blorium",
+    "south": "neoforgedlmb:block/blorium",
+    "west": "neoforgedlmb:block/blorium",
+    "particle": "neoforgedlmb:block/blorium"
+  },
+  "render_type": "solid"
+}

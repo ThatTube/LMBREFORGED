@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "neoforgedlmb:block/lava_top",
+    "up": "neoforgedlmb:block/lava_top",
+    "north": "neoforgedlmb:block/copper_lava",
+    "east": "neoforgedlmb:block/copper_lava",
+    "south": "neoforgedlmb:block/copper_lava",
+    "west": "neoforgedlmb:block/copper_lava",
+    "particle": "neoforgedlmb:block/copper_lava"
+  },
+  "render_type": "solid"
+}

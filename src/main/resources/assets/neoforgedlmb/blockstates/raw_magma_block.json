@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "neoforgedlmb:block/raw_magma_block"
+    }
+  }
+}

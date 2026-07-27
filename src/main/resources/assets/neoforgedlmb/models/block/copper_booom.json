@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "neoforgedlmb:block/top",
+    "up": "minecraft:block/oxidized_cut_copper",
+    "north": "neoforgedlmb:block/copper_booom",
+    "east": "neoforgedlmb:block/copper_booom",
+    "south": "neoforgedlmb:block/copper_booom",
+    "west": "neoforgedlmb:block/copper_booom",
+    "particle": "neoforgedlmb:block/copper_booom"
+  },
+  "render_type": "solid"
+}
