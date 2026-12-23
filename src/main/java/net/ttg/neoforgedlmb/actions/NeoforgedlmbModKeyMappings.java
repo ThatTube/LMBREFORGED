@@ -1,4 +1,4 @@
-package net.ttg.neoforgedlmb.actions;
+ackage net.ttg.neoforgedlmb.actions;
 
 import net.minecraft.client.KeyMapping;
 import net.minecraft.client.Minecraft;
