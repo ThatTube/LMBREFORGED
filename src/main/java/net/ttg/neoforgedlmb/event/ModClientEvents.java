@@ -26,42 +26,24 @@ public class ModClientEvents {
     @SubscribeEvent
     public static void registerRenderers(EntityRenderersEvent.RegisterRenderers event) {
 
-        // Configurando a Monstruosidade usando o Renderer Genérico (GeckoLib)
-        event.registerEntityRenderer(ModEntities.MONSTROSITY.get(),
+        // Exemplo com Geckolib
+      /*  event.registerEntityRenderer(ModEntities.MONSTROSITY.get(),
                 context -> new GenericMobRenderer<>(
                         context,
                         "neoforgedlmb",
                         "monstrosity",
                         5f
                 )
-        );
+        ); */
 
-        event.registerEntityRenderer(ModEntities.OIL_ENGINER.get(),
-                context -> new GenericMobRenderer<>(
-                        context,
-                        "neoforgedlmb",
-                        "oil_enginer",
-                        0.5f
-                )
-        );
-
-        // TEMPORARIAMENTE DESATIVADO: ShrimpEntity nao implementa GeoEntity
-        // ("no instance(s) of type variable(s) exist so that ShrimpEntity conforms to
-        // GeoEntity"), entao GenericMobRenderer nao serve para ela. Enquanto isso nao
-        // e resolvido, SPAWNAR UM SHRIMP VAI CRASHAR (renderer null) igual ao bug do
-        // oil_enginer/oil_drop. Assim que eu vir o codigo de ShrimpEntity eu registro
-        // o renderer correto aqui (provavelmente um MobRenderer vanilla, se ela nao usa
-        // GeckoLib).
-        // event.registerEntityRenderer(ModEntities.SHRIMP.get(), ...);
-
-        // FIX (causa real do crash ao surgir o oil_enginer): OIL_DROP e um
-        // ThrowableItemProjectile (bola de oleo arremessada), NAO um PathfinderMob+GeoEntity.
-        // GenericMobRenderer nao serve para ele (nem compilaria com esse bound generico).
-        // O renderer nativo correto para ThrowableItemProjectile e o ThrownItemRenderer do
-        // proprio Minecraft (o mesmo usado por bola de neve, ovo, pocao arremessada): ele
-        // apenas desenha o item retornado por getDefaultItem() (BLACK_CONCRETE) girando no ar.
-        event.registerEntityRenderer(ModEntities.OIL_DROP.get(),
+         //Exemplo Projetil
+       /* event.registerEntityRenderer(ModEntities.OIL_DROP.get(),
                 context -> new ThrownItemRenderer<>(context, 1.0f, false)
-        );
+        ); */
+
+
+
+
+
     }
 }

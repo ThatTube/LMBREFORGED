@@ -42,7 +42,7 @@ import net.neoforged.neoforge.common.NeoForge;
 import net.neoforged.neoforge.event.server.ServerStartingEvent;
 import net.neoforged.neoforge.network.event.RegisterPayloadHandlersEvent;
 import net.neoforged.neoforge.network.registration.PayloadRegistrar;
-import net.ttg.neoforgedlmb.actions.BootsHabilityMessage;
+//import net.ttg.neoforgedlmb.actions.BootsHabilityMessage;
 import net.ttg.neoforgedlmb.actions.SetupAnimations;
 import net.ttg.neoforgedlmb.block.ModBlocks;
 import net.ttg.neoforgedlmb.entity.ModEntities;
@@ -109,7 +109,7 @@ public class ReforgedLMod {
 
     private void registerPayloads(RegisterPayloadHandlersEvent event) {
         final PayloadRegistrar registrar = event.registrar("1");
-        BootsHabilityMessage.registerMessage(registrar);
+        //BootsHabilityMessage.registerMessage(registrar);
         SetupAnimations.NeoforgedlmbModAnimationMessage.registerMessage(registrar);
         // TauntMessage.registerMessage(registrar);
         // CMessage.registerMessage(registrar);

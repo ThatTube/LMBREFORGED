@@ -22,7 +22,7 @@ import net.ttg.neoforgedlmb.item.ModItems;
 
 
 public class BootsHabilityOnKeyPressed {
-    public static void execute(LevelAccessor world, double x, double y, double z, Entity entity) {
+   /* public static void execute(LevelAccessor world, double x, double y, double z, Entity entity) {
         if (entity == null)
             return;
         if ((entity instanceof LivingEntity _entGetArmor ? _entGetArmor.getItemBySlot(EquipmentSlot.FEET) : ItemStack.EMPTY).getItem() == ModItems.MONSTROUS_FOOTWEAR_BOOTS.asItem()
@@ -56,5 +56,5 @@ public class BootsHabilityOnKeyPressed {
             if (entity instanceof Player _player)
                 _player.getCooldowns().addCooldown((entity instanceof LivingEntity _entGetArmor ? _entGetArmor.getItemBySlot(EquipmentSlot.FEET) : ItemStack.EMPTY).getItem(), 200);
         }
-    }
+    }*/
 }

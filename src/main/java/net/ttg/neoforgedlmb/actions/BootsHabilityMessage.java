@@ -9,7 +9,7 @@ import net.minecraft.world.level.Level;
 import net.neoforged.neoforge.network.handling.IPayloadContext;
 import net.neoforged.neoforge.network.registration.PayloadRegistrar;
 import net.ttg.neoforgedlmb.ReforgedLMod;
-
+/*
 public class BootsHabilityMessage implements CustomPacketPayload {
 
     public static final Type<BootsHabilityMessage> TYPE =
@@ -57,4 +57,4 @@ public class BootsHabilityMessage implements CustomPacketPayload {
     public Type<? extends CustomPacketPayload> type() {
         return TYPE;
     }
-}
+} */

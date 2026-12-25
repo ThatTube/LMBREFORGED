@@ -22,6 +22,6 @@ public class ModAttributes {
     @SubscribeEvent
     public static void addAttributes(EntityAttributeModificationEvent event) {
         // A correção aqui: passamos o Holder (SHRIMP_METTER) e o valor padrão (0.0)
-        event.add(ModEntities.SHRIMP.get(), SHRIMP_METTER, 0.0);
+
     }
 }
