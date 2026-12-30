@@ -66,6 +66,8 @@ neoForge {
 
             // Comma-separated list of namespaces to load gametests from. Empty = all namespaces.
             systemProperty 'neoforge.enabledGameTestNamespaces', project.mod_id
+
+            programArguments.addAll('--username', 'Luca_Tube', '--uuid', '38df3f12-3dc7-4c01-b047-79545668c80c')
         }
 
         server {

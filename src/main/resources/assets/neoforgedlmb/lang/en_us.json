@@ -3,5 +3,11 @@
   "item_group.neoforgedlmb.lmb_itens": "LMB Items",
   "item_group.neoforgedlmb.lmb_blocks": "LMB Blocks",
   "item_group.neoforgedlmb.lmb_mobs": "LMB Mobs",
-  "block.neoforgedlmb.colosseum_bricks_line": "Colosseum Bricks"
+  "block.neoforgedlmb.colosseum_bricks_line": "Colosseum Bricks",
+  "item.neoforgedlmb.ht_ingot": "Hellish Tungsten Ingot",
+  "item.neoforgedlmb.spaghetti": "Spaghetti",
+  "block.neoforgedlmb.diamond_bricks": "Diamond Bricks",
+  "block.neoforgedlmb.opal_ore": "Opal Ore",
+  "block.neoforgedlmb.opal_block": "Opal Block",
+  "item.neoforgedlmb.opal": "Opal"
 }

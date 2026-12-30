@@ -3,6 +3,13 @@
   "item_group.neoforgedlmb.lmb_itens": "Itens do LMB",
   "item_group.neoforgedlmb.lmb_blocks": "Blocos do LMB",
   "item_group.neoforgedlmb.lmb_mobs": "Mobs do LMB",
-  "block.neoforgedlmb.colosseum_bricks_line": "Tijolos do Coliseu"
+  "block.neoforgedlmb.colosseum_bricks_line": "Tijolos do Coliseu",
+  "item.neoforgedlmb.ht_ingot": "Lingote de Tungstênio Infernal",
+  "item.neoforgedlmb.spaghetti": "Espaguete",
+  "block.neoforgedlmb.diamond_bricks": "Tijolos de Diamante",
+  "block.neoforgedlmb.opal_ore": "Minério de Opala",
+  "block.neoforgedlmb.opal_block": "Bloco de Opala",
+  "item.neoforgedlmb.opal": "Opala"
+
 
 }

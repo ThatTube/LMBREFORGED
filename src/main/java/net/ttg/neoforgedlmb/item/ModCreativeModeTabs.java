@@ -19,7 +19,9 @@ public class ModCreativeModeTabs {
             () -> CreativeModeTab.builder().icon(() -> new ItemStack(ModItems.TEST.get()))
                     .title(Component.translatable("item_group.neoforgedlmb.lmb_itens"))
                     .displayItems((itemDiplayParameters, output) -> {
-                       // output.accept(ModItems.GREEN_MAGMA_CREAM.get());
+                      output.accept(ModItems.HT_INGOT.get());
+                      output.accept(ModItems.SPAGHETTI.get());
+                      output.accept(ModItems.OPAL.get());
 
                     })
 
@@ -27,12 +29,15 @@ public class ModCreativeModeTabs {
     );
 
     public static final Supplier<CreativeModeTab> LMB_BLOCKS_TAB = CREATIVE_MODE_TAB.register("lmb_blocks_tab",
-            () -> CreativeModeTab.builder().icon(() -> new ItemStack(ModBlocks.COLOSSEUM_BRICKS.get()))
+            () -> CreativeModeTab.builder().icon(() -> new ItemStack(ModItems.TEST.get()))
                     .title(Component.translatable("item_group.neoforgedlmb.lmb_blocks"))
                     .withTabsBefore(ResourceLocation.fromNamespaceAndPath(ReforgedLMod.MOD_ID, "lmb_mobs_tab"))
                     .displayItems((itemDiplayParameters, output) -> {
                         output.accept(ModBlocks.COLOSSEUM_BRICKS.get());
                         output.accept(ModBlocks.COLOSSEUM_BRICKS_LINE.get());
+                        output.accept(ModBlocks.DIAMOND_BRICKS.get());
+                        output.accept(ModBlocks.OPAL_BLOCK.get());
+                        output.accept(ModBlocks.OPAL_ORE.get());
 
                     })
 

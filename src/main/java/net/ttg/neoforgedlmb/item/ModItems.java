@@ -21,6 +21,16 @@ public class ModItems {
     public static final DeferredItem<Item> TEST = ITEMS.register("test",
             () -> new Item(new Item.Properties()));
 
+    public static final DeferredItem<Item> HT_INGOT = ITEMS.register("ht_ingot",
+            () -> new Item(new Item.Properties()));
+
+    public static final DeferredItem<Item> SPAGHETTI = ITEMS.register("spaghetti",
+            () -> new Item(new Item.Properties()));
+
+    public static final DeferredItem<Item> OPAL = ITEMS.register("opal",
+            () -> new Item(new Item.Properties()));
+
+
     public static void register(IEventBus eventBus) {
         ITEMS.register(eventBus);
     }

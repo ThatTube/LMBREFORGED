@@ -23,21 +23,39 @@ public class ModBlocks {
     *   public static final DeferredBlock<Block> NOME_DO_BLOCO = registerBlock("nome_do_bloco",
              () ->
                   new Block(BlockBehaviour.Properties.of().strength(1f, 10f)
-                          .sound(SoundType.STONE).emissiveRendering((bs, br, bp) -> true)
+                          .sound(SoundType.STONE).requiresCorrectToolForDrops().emissiveRendering((bs, br, bp) -> true)
                           .lightLevel(s->15)));
     *
     */
 
     public static final DeferredBlock<Block> COLOSSEUM_BRICKS = registerBlock("colosseum_bricks",
             () ->
-                    new Block(BlockBehaviour.Properties.of().strength(1f, 10f)
-                            .sound(SoundType.NETHER_BRICKS).emissiveRendering((bs, br, bp) -> true)
+                    new Block(BlockBehaviour.Properties.of().strength(2f, 6f)
+                            .sound(SoundType.NETHER_BRICKS).requiresCorrectToolForDrops()
                             ));
 
     public static final DeferredBlock<Block> COLOSSEUM_BRICKS_LINE = registerBlock("colosseum_bricks_line",
             () ->
-                    new Block(BlockBehaviour.Properties.of().strength(1f, 10f)
-                            .sound(SoundType.NETHER_BRICKS).emissiveRendering((bs, br, bp) -> true)
+                    new Block(BlockBehaviour.Properties.of().strength(2f, 6f)
+                            .sound(SoundType.NETHER_BRICKS).requiresCorrectToolForDrops()
+                    ));
+
+    public static final DeferredBlock<Block> DIAMOND_BRICKS = registerBlock("diamond_bricks",
+            () ->
+                    new Block(BlockBehaviour.Properties.of().strength(-1f, 3600000.0f)
+                            .sound(SoundType.METAL)
+                    ));
+
+    public static final DeferredBlock<Block> OPAL_ORE = registerBlock("opal_ore",
+            () ->
+                    new Block(BlockBehaviour.Properties.of().strength(2.2f, 2.8f)
+                            .sound(SoundType.STONE).requiresCorrectToolForDrops()
+                    ));
+
+    public static final DeferredBlock<Block> OPAL_BLOCK = registerBlock("opal_block",
+            () ->
+                    new Block(BlockBehaviour.Properties.of().strength(4.5f, 5.4f)
+                            .sound(SoundType.METAL).requiresCorrectToolForDrops()
                     ));
 
 
